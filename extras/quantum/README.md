@@ -6,7 +6,7 @@
 
 **Play it now: [larryd.ai/quantum](https://larryd.ai/quantum/)**
 
-Or download it and open `index.html`. Nothing to install, no account, works offline.
+Or take this folder and open `index.html`. Nothing to install, no account, works offline.
 
 ## It's free
 
