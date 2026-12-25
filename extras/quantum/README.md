@@ -45,7 +45,7 @@ Everything is in `python/`. It needs Python 3.12 or newer and nothing else.
 
 ## The fine print
 
-It is a simulator: real math on an ordinary computer, not a quantum computer and not faster than one. The noise, the drift and the prices in the race are our own choices, not measurements. The code is Apache 2.0; Larry, the LARRYD name, the logos and the PFC 02 letters are ours and not part of that license. The page uses three.js (MIT) and Libre Franklin (OFL), see `THIRD_PARTY.txt`. Not affiliated with IBM; Qiskit is a trademark of IBM.
+It is a simulator: real math on an ordinary computer, not a quantum computer and not faster than one. The noise, the drift and the prices in the race are our own choices, not measurements. The code is Apache 2.0; Larry, the LARRYD name, the logos and the PFC 02 letters are ours and not part of that license. The page uses three.js (MIT) and Libre Franklin (OFL), see `THIRD_PARTY.txt`. IBM, IBM Quantum and Qiskit are trademarks of IBM; NVIDIA is a trademark of NVIDIA. We are not part of, affiliated with or endorsed by either.
 
 Made by [LARRYD](https://larryd.ai), part of Positive Feedback™.
 © 2026 Coteclat LLC
