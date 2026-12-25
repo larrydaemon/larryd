@@ -40,7 +40,7 @@ One command, `larryd` (`larryd help` lists them, `larryd --version` says which; 
 - Anywhere else, one line: `claude mcp add larryd -- larryd mcp`
 - As a plugin (the tools and the skill): this repository is a Claude Code marketplace; its plugin is `plugin/`.
 
-## A little extra: Quantum Christmas
+## A little extra: Quantum Simulator
 A free quantum simulator, written from scratch: eight lights, eight qubits, a wall of old televisions.
 [Play it](https://larryd.ai/quantum/) or take the code: [extras/quantum](extras/quantum).
 
