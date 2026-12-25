@@ -14,6 +14,12 @@ Or take this folder and open `index.html`. Nothing to install, no account, works
 
 Use it, change it, teach with it, build on it, sell what you make with it. The code is Apache 2.0, the same as LARRYD. All we ask is what the license asks: keep our name on it.
 
+## Read the paper
+
+**[Quantum Computing You Can Tinker With: An Eight-Qubit Simulator with Noise and Drift](paper.pdf)**, by Christensen Coteclat. Ten pages: how it works, how we checked it, and the limit we hit.
+
+> Eight qubits hold 256 states at once. A human holds four, and then stops.
+
 ## What you can do
 
 - **Measure.** Two entangled lights always agree. Try all eight.
@@ -23,7 +29,7 @@ Use it, change it, teach with it, build on it, sell what you make with it. The c
 
 ## We wrote it from scratch
 
-The whole simulator is one file of plain Python, under 200 lines, with no quantum library. We then checked it against Qiskit: 200 random circuits without noise and 40 with noise agreed to better than 10 decimals. The version in your browser was checked against the Python the same way.
+The whole simulator is one file of plain Python, under 200 lines, with no quantum library. We then checked it against Qiskit: on 400 random circuits, half of them with noise, the largest difference was below 0.00000000000001. The version in your browser was checked against the Python the same way.
 
 ## The qubits are simulated. The wires are real.
 
@@ -44,6 +50,8 @@ Everything is in `python/`. It needs Python 3.12 or newer and nothing else.
 - `door.py` jobs in the shape of an IBM Sampler job, in and out
 - `drift.py`, `race.py` the drift, and the race
 - `python3 test_quantum.py` runs the tests
+- `check/check_qiskit.py` repeats the comparison with Qiskit (`pip install qiskit==2.6.3 qiskit-aer==0.18.4 numpy`)
+- `check/tables.py` prints the numbers in the paper's tables, `race.json` holds the race
 
 ## The fine print
 

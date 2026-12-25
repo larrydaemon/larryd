@@ -42,7 +42,7 @@ One command, `larryd` (`larryd help` lists them, `larryd --version` says which; 
 
 ## A little extra: Quantum Simulator
 A free quantum simulator, written from scratch: eight lights, eight qubits, a wall of old televisions.
-[Play it](https://larryd.ai/quantum/) or take the code: [extras/quantum](extras/quantum).
+[Play it](https://larryd.ai/quantum/), take the code: [extras/quantum](extras/quantum), or [read the paper](extras/quantum/paper.pdf).
 
 ## Tests
     python3 -m venv .venv && .venv/bin/pip install -e . pytest && .venv/bin/python -m pytest -q
