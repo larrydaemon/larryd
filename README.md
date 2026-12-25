@@ -40,6 +40,10 @@ One command, `larryd` (`larryd help` lists them, `larryd --version` says which; 
 - Anywhere else, one line: `claude mcp add larryd -- larryd mcp`
 - As a plugin (the tools and the skill): this repository is a Claude Code marketplace; its plugin is `plugin/`.
 
+## A little extra: Quantum Christmas
+A free quantum simulator, written from scratch: eight lights, eight qubits, a wall of old televisions.
+[Play it](https://larryd.ai/quantum/) or take the code: [extras/quantum](extras/quantum).
+
 ## Tests
     python3 -m venv .venv && .venv/bin/pip install -e . pytest && .venv/bin/python -m pytest -q
 `proofs/claude_code_fixes_an_agent.sh` shows Claude Code fixing a planted agent with the tools (it uses the claude command).

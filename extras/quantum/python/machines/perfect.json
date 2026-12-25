@@ -1,0 +1,8 @@
+{
+ "name": "perfect",
+ "version": "1",
+ "qubits": 12,
+ "about": "No noise at all. No real machine is like this.",
+ "settings": null,
+ "checksum": "03af55ddd0d3513be8b9037f3d1fbcea1b3171dcdc9a09df75ea44babf3a0d25"
+}

@@ -1,0 +1,51 @@
+# Quantum Christmas
+
+[![Quantum Christmas](share.jpg)](https://larryd.ai/quantum/)
+
+**A free quantum simulator, written from scratch.** Eight lights, eight qubits, a wall of old televisions, and a two-headed cat named Larry.
+
+**Play it now: [larryd.ai/quantum](https://larryd.ai/quantum/)**
+
+Or download it and open `index.html`. Nothing to install, no account, works offline.
+
+## It's free
+
+Use it, change it, teach with it, build on it, sell what you make with it. The code is Apache 2.0, the same as LARRYD. All we ask is what the license asks: keep our name on it.
+
+## What you can do
+
+- **Measure.** Two entangled lights always agree. Try all eight.
+- **Build your own.** Put gates on the lines and watch the lights answer.
+- **Turn up the noise.** Real machines make mistakes. See what it does.
+- **Watch the drift race.** When should a drifting machine be calibrated again? The clock is winning.
+
+## We wrote it from scratch
+
+The whole simulator is one file of plain Python, under 200 lines, with no quantum library. We then checked it against Qiskit: 200 random circuits without noise and 40 with noise agreed to better than 10 decimals. The version in your browser was checked against the Python the same way.
+
+## The qubits are simulated. The wires are real.
+
+In the simulator, a line joins the lights that belong together. On our platform, **virtual wires** join AI agents the same way: what is connected works as one. They are in the **AI Atom Shell**, in **Cozier** and in our **Data Fabric**, and they are in use today at [Positive Feedback](https://positivefeedback.ai).
+
+The platform does not run on qubits, and we don't pretend it does. What they share is the technology around the math, and you can read it here in `python/door.py`:
+
+- **one identity for every job,** so the same job is never run twice
+- **a checksum on every machine file,** so a changed one is refused
+- **a receipt for every answer,** and a log where each line holds the one before
+- **honest states:** valid, partial (and what is missing), or invalid
+
+## For developers
+
+Everything is in `python/`. It needs Python 3.12 or newer and nothing else.
+
+- `quantum.py` the simulator
+- `door.py` jobs in the shape of an IBM Sampler job, in and out
+- `drift.py`, `race.py` the drift, and the race
+- `python3 test_quantum.py` runs the tests
+
+## The fine print
+
+It is a simulator: real math on an ordinary computer, not a quantum computer and not faster than one. The noise, the drift and the prices in the race are our own choices, not measurements. The code is Apache 2.0; Larry, the LARRYD name and the logos are ours and not part of that license. The page uses three.js (MIT) and Libre Franklin (OFL), see `THIRD_PARTY.txt`. Not affiliated with IBM; Qiskit is a trademark of IBM.
+
+Merry Christmas from [LARRYD](https://larryd.ai), part of Positive Feedback™.
+© 2026 Coteclat LLC

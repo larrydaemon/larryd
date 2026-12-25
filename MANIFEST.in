@@ -6,3 +6,4 @@ prune listings
 prune proofs
 global-exclude __pycache__ *.pyc *.db
 prune website
+prune extras
