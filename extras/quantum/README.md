@@ -6,6 +6,8 @@
 
 **Play it now: [larryd.ai/quantum](https://larryd.ai/quantum/)**
 
+The website has a green dark mode and an amber light mode: press the moon or the sun, top right.
+
 Or take this folder and open `index.html`. Nothing to install, no account, works offline.
 
 ## It's free
